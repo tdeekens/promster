@@ -40,26 +40,26 @@
     "@babel/preset-env": "8.1.5",
     "@babel/preset-typescript": "8.1.5",
     "@changesets/changelog-github": "2.0.1",
-    "@changesets/cli": "3.0.3",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@changesets/cli": "3.1.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@manypkg/cli": "0.25.1",
     "@tsconfig/node26": "catalog:",
     "@types/node": "catalog:",
     "@types/semver": "catalog:",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "check-node-version": "4.2.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "lint-staged": "17.7.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "typescript": "catalog:",
     "vitest": "catalog:"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "warn"
     }
   },
@@ -68,5 +68,5 @@
     "npm": ">=11",
     "pnpm": ">=12.4"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.26.0"
 }

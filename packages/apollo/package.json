@@ -52,14 +52,14 @@
     "dev": "tsdown --watch"
   },
   "dependencies": {
-    "@apollo/server": "5.5.2",
+    "@apollo/server": "5.5.4",
     "@promster/metrics": "workspace:*",
     "merge-options": "catalog:",
     "tslib": "catalog:"
   },
   "devDependencies": {
-    "@graphql-tools/schema": "11.0.9",
-    "@graphql-tools/utils": "13.2.2",
+    "@graphql-tools/schema": "11.0.10",
+    "@graphql-tools/utils": "13.2.3",
     "@promster/server": "workspace:*",
     "@promster/tsconfig": "workspace:*",
     "@promster/tsdown-config": "workspace:*",
