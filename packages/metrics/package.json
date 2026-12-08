@@ -1,6 +1,6 @@
 {
   "name": "@promster/metrics",
-  "version": "16.0.2",
+  "version": "16.0.3",
   "description": "Metrics utilities used by all other server integrations",
   "keywords": [
     "continousdelivery",

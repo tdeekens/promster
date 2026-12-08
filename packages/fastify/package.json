@@ -1,6 +1,6 @@
 {
   "name": "@promster/fastify",
-  "version": "16.0.2",
+  "version": "16.0.3",
   "description": "Fastify server integrations of promster",
   "keywords": [
     "continousdelivery",

@@ -1,5 +1,13 @@
 # @promster/apollo
 
+## 16.0.3
+
+### Patch Changes
+
+- [#1656](https://github.com/tdeekens/promster/pull/1656) [`2fe8c18`](https://github.com/tdeekens/promster/commit/2fe8c18915d1114bd5aea56f3b51f6dd47aa49b7) Thanks [@tdeekens](https://github.com/tdeekens)! - chore(deps): update dependency dashboard updates (@apollo/server to v5.5.4, undici to v8.14.1, @graphql-tools/schema to v11.0.10, @graphql-tools/utils to v13.2.3)
+- Updated dependencies []:
+  - @promster/metrics@16.0.3
+
 ## 16.0.2
 
 ### Patch Changes
