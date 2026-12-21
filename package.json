@@ -36,9 +36,9 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@babel/core": "8.1.5",
+    "@babel/core": "8.1.9",
     "@babel/preset-env": "8.1.5",
-    "@babel/preset-typescript": "8.1.5",
+    "@babel/preset-typescript": "8.1.8",
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.1.0",
     "@commitlint/cli": "21.3.0",
