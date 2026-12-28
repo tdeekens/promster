@@ -1,6 +1,6 @@
 {
   "name": "@promster/hapi",
-  "version": "16.0.2",
+  "version": "16.0.3",
   "description": "Hapi server integrations of promster",
   "keywords": [
     "continousdelivery",
